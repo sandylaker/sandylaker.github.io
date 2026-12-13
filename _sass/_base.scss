@@ -1310,3 +1310,10 @@ ninja-keys::part(ninja-input-wrapper) {
   background-color: var(--global-theme-color);
   color: var(--global-text-color);
 }
+
+// Justify the homepage bio and hyphenate long words to avoid wide gaps
+.bio p {
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}

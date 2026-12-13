@@ -15,7 +15,7 @@ social: true # includes social icons at the bottom of the page
 
 I received my PhD from _LMU Munich_, where I was supervised by Prof. Dr. Bernd Bischl
 and Prof. Dr. David Rügamer, and was a junior member of the
-[Munich Center for Machine Learning (MCML)](https://mcml.ai).
+_Munich Center for Machine Learning (MCML)_.
 In 2024, I was a visiting researcher at the lab of Prof. Dr. Kenji Kawaguchi at
 the _National University of Singapore (NUS)_.
 In 2025, I did an Applied Scientist Internship at _Amazon_, where I worked on
